@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Simple Static Page</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="logo">My Static Page</h1>
+        <nav class="nav">
+          <a href="#">Home</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h2>Welcome</h2>
+          <p>This is a small, responsive static page created for a quick demo.</p>
+          <button id="moreBtn">Learn more</button>
+        </div>
+      </section>
+
+      <section id="about" class="container section">
+        <h3>About</h3>
+        <p>Simple markup, a little CSS, and a tiny JavaScript file to show interactivity.</p>
+      </section>
+
+      <section id="contact" class="container section">
+        <h3>Contact</h3>
+        <p>Want to try this locally? Open this file in your browser or use a static server.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> My Static Page</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
